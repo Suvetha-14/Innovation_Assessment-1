@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .catalog {
+            width: 80%;
+            max-width: 1200px;
+            text-align: center;
+        }
+        .catalog h1 {
+            color: #1a73e8;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        .catalog p {
+            color: #5f6368;
+            margin-bottom: 20px;
+        }
+        .product-grid {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .product-card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            width: 250px; /* Increased for better visibility */
+            padding: 15px;
+            text-align: left;
+            transition: transform 0.2s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-card img {
+            width: 80%;
+            height: auto;
+            border-radius: 5px;
+        }
+        .product-card h3 {
+            color: #1a73e8;
+            font-size: 1.1em;
+            margin: 10px 0 5px;
+        }
+        .product-card p {
+            color: #5f6368;
+            font-size: 0.9em;
+            margin: 0 0 10px;
+        }
+        .price {
+            font-size: 1.2em;
+            color: #202124;
+            display: flex;
+            align-items: baseline;
+        }
+        .discount {
+            color: #d93025;
+            font-size: 0.8em;
+            margin-left: 10px;
+        }
+        .view-details {
+            background-color: #1a73e8;
+            color: #fff;
+            border: none;
+            padding: 8px 8px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 10px;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+            font-size: 1em;
+        }
+        .view-details:hover {
+            background-color: #1557b0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .product-card {
+                width: 80%;
+                max-width: 250px;
+            }
+            .product-grid {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="catalog">
+        <h1>Product Catalog</h1>
+        <p>Discover amazing products</p>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp" alt="Essence Mascara Lash Princess">
+                <h3>Essence Mascara Lash Princess</h3>
+                <p>Essence</p>
+                <p>The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects.</p>
+                <div class="price">$9.99 <span class="discount">-10.48%</span></div>
+                <a href="view1.html" class="view-details">View Details</a>
+            </div>
+            <div class="product-card">
+                <img src="https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp" alt="Eyeshadow Palette with Mirror">
+                <h3>Eyeshadow Palette with Mirror</h3>
+                <p>Glamour Beauty</p>
+                <p>The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks.</p>
+                <div class="price">$19.99 <span class="discount">-18.19%</span></div>
+                <a href="view2.html" class="view-details">View Details</a>
+            </div>
+            <div class="product-card">
+                <img src="https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp" alt="Powder Canister">
+                <h3>Powder Canister</h3>
+                <p>Velvet Touch</p>
+                <p>The Powder Canister is a finely milled setting powder designed to set makeup and control shine.</p>
+                <div class="price">$14.99 <span class="discount">-9.84%</span></div>
+                <a href="view3.html" class="view-details">View Details</a>
+            </div>
+            <div class="product-card">
+                <img src="https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp" alt="Red Lipstick">
+                <h3>Red Lipstick</h3>
+                <p>Chic Cosmetics</p>
+                <p>The Red Lipstick is a classic and bold choice for adding a pop of color to your...</p>
+                <div class="price">$12.99 <span class="discount">-12%</span></div>
+                <a href="view4.html" class="view-details">View Details</a>
+            </div>
+            <div class="product-card">
+                <img src="https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp" alt="Red Nail Polish">
+                <h3>Red Nail Polish</h3>
+                <p>Nail Couture</p>
+                <p>The Red Nail Polish offers a rich and glossy red hue for vibrant and polished na...</p>
+                <div class="price">$8.99 <span class="discount">-14.4%</span></div>
+                <a href="view5.html" class="view-details">View Details</a>
+            </div>
+            <div class="product-card">
+                <img src="https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp" alt="Calvin Klein CK One">
+                <h3>Calvin Klein CK One</h3>
+                <p>Calvin Klein</p>
+                <p>CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and cl...</p>
+                <div class="price">$49.99 <span class="discount">-1.8%</span></div>
+                <a href="view6.html" class="view-details">View Details</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
